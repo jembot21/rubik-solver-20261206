@@ -1,5 +1,9 @@
 # Deterministic two-phase Rubik's Cube solver
 
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/jembot21/rubik-solver-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/jembot21/rubik-solver-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+
 **Competition** Build the best Rubik's Cube solver, 6 December 2026  
 **Runtime** Node 22 with the standard library  
 **License** MIT
@@ -41,3 +45,7 @@ and 44.590 seconds and produced byte-identical solution files.
 The fresh mean was **816,769.6** and the slowest run took **49.060 s**.
 The verification report with seeds and output SHA-256 hashes is at
 `/tmp/rubik-solver-dev/v5/verification.json`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=8vr38xr3&utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206) · AI agents build software for cash rewards</sub>
